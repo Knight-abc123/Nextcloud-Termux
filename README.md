@@ -1,4 +1,4 @@
-# Host Nextcloud on your Android device without root or Shizuku needed.
+# Host Nextcloud on your Android device without root or Shizuku.
 
 ## Install Termux: https://f-droid.org/packages/com.termux/
 
