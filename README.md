@@ -2,16 +2,12 @@
 
 ## Install Termux: https://f-droid.org/packages/com.termux/
 
-Download the scripts `install_dependencies_nextcloud.sh`, `setup_nextcloud.sh`, `update_nextcloud.sh`, `start_nextcloud.sh`, `stop_nextcloud.sh` and `uninstall_nextcloud.sh`
+Download the scripts `install_dependencies_nextcloud.sh`, `setup_nextcloud.sh`, `update_nextcloud.sh`, `start_nextcloud.sh`, `stop_nextcloud.sh` and `uninstall_nextcloud.sh`.
 
 Open Termux and run `termux-setup-storage` then open your file manager and add all of the scripts into the Termux directory.
 
 Run the following in this specific order:
 
-### Update Termux packages
-```
-pkg update && pkg update
-```
 ### Allow executing the scripts
 ```
 chmod +x install_dependencies_nextcloud.sh
