@@ -4,6 +4,8 @@
 
 Download the scripts `install_dependencies_nextcloud.sh`, `setup_nextcloud.sh`, `update_nextcloud.sh` and `start_nextcloud.sh`
 
+Open Termux and run `termux-setup-storage` then open your file manager and add all of the scripts into the Termux directory.
+
 Run the following in this specific order:
 
 ### Update Termux packages
