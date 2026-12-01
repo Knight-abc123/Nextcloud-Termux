@@ -1,0 +1,29 @@
+# Host Nextcloud on your Android device without root or Shizuku needed.
+
+## Install Termux: https://f-droid.org/packages/com.termux/
+
+Download the scripts `install_dependencies_nextcloud.sh`, `setup_nextcloud.sh`, `update_nextcloud.sh` and `start_nextcloud.sh`
+
+Run the following in this specific order:
+
+### Update Termux packages
+```
+pkg update && pkg update
+```
+### Allow executing the scripts
+```
+chmod +x install_dependencies_nextcloud.sh
+chmod +x setup_nextcloud.sh
+chmod +x update_nextcloud.sh
+chmod +x start_nextcloud.sh
+```
+### Now run the scripts in the following order:
+```
+./install_dependencies_nextcloud.sh
+./setup_nextcloud.sh
+./start_nextcloud.sh
+```
+### To update the instance, run this command:
+```
+./update_nextcloud.sh
+```
