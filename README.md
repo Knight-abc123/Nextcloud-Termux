@@ -27,3 +27,6 @@ chmod +x start_nextcloud.sh
 ```
 ./update_nextcloud.sh
 ```
+Once you're done, you can access it from http://127.0.0.1:8080
+
+You can also access it through Tailscale https://f-droid.org/packages/com.tailscale.ipn/
